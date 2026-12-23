@@ -5,7 +5,7 @@
   <img src="assets/name-light.svg" width="100%" alt="John Lopez. The letters assemble from raw, to cleaned, to ready to use.">
 </picture>
 
-**Data engineer in Manila.** I turn messy source files into tables people can trust. Information Systems at the University of Santo Tomas, Dean's Lister, graduating in 2028.
+**Data engineer in Manila.** I turn messy source files into tables people can trust. Information Systems at the University of Santo Tomas, Dean's Lister, expected to graduate in 2028.
 
 <a href="https://www.linkedin.com/in/jatjatlopez/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="Connect on LinkedIn" height="38"></picture></a>
 
@@ -25,7 +25,7 @@
   <img src="assets/map-light.svg" width="100%" alt="Transit-style map of five data pipelines. Three of them run through Databricks, two through AWS S3 and two through dbt.">
 </picture>
 
-- **[Crypto pipeline](https://github.com/johnbblopez/lopez-crypto-pipeline)**: three live sources, more than 900 scheduled ingestion runs
+- **[Crypto pipeline](https://github.com/johnbblopez/lopez-crypto-pipeline)**: three data sources, more than 900 scheduled ingestion runs
 - **[Banking data stack](https://github.com/johnbblopez/lopez-banking-modern-datastack)**: every database change streamed to Snowflake, with full history
 - **[Sportsbar ETL](https://github.com/johnbblopez/sportsbar-etl-proj)**: 40 million units of simulated sales, safe to re-run
 - **[Sales lakehouse](https://github.com/johnbblopez/databricks_DE_proj)**: CRM and ERP files joined into one star schema
@@ -37,17 +37,13 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/roles-dark-small.svg">
   <source media="(max-width: 600px)" srcset="assets/roles-light-small.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/roles-dark.svg">
-  <img src="assets/roles-light.svg" width="100%" alt="Databricks, Student Fellow, Aug 2026 to now: leading workshops and datathons for 100+ students. AWS Builders UST, Data Engineering Lead, Nov 2026 to now: teaching 20+ members and mentoring 10+ data engineers. KPMG Philippines, Technology Consultant Intern, Sep to Nov 2026: wrote 20+ user stories. Eskwelabs, Data Modeler Intern, May to Aug 2026: modeled loan risk on 7,700+ records. Juana Maria Delicacies, Operations and Systems Analyst, May 2025 to May 2026: automated 20 hours of work a week.">
+  <img src="assets/roles-light.svg" width="100%" alt="Databricks, Student Fellow, Aug 2026 to now: leading workshops and datathons for 100+ students. AWS Builders UST, Data Engineering Lead, Nov 2026 to now: teaching 20+ members and mentoring 10+ data engineers. KPMG Philippines, Technology Consultant Intern, Sep to Nov 2026: wrote 20+ user stories. Eskwelabs, Data Modeler Intern, May to Aug 2026: modeled loan risk on 7,700+ records. Juana Maria Delicacies, Operations and Systems Analyst, May 2025 to May 2026: automated about 20 hours of work a week.">
 </picture>
 
-<details>
-<summary><b>Skills and certifications</b></summary>
-<br>
+### Skills
 
 **Pipelines:** Python, SQL, PySpark, dbt, Airflow, Kafka, Docker, CI/CD, Git<br>
 **Platforms:** Databricks, Snowflake, AWS, Azure<br>
 **Analytics:** Power BI, Looker Studio, Streamlit, Excel<br>
 **Certified:** DataCamp Data Engineer Professional, DataCamp Data Analyst Professional, Scrum Fundamentals<br>
 **Community:** moderator at [Data Engineering Pilipinas](https://github.com/dataengineeringpilipinas)
-
-</details>
