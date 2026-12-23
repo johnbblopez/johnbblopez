@@ -5,7 +5,7 @@
   <img src="assets/header-light.svg" width="100%" alt="select * from builders where obsession &gt; talent. One row returned: John Lopez. Data, Cloud &amp; AI.">
 </picture>
 
-**I build technology that helps businesses grow.** At a food distributor, I brought 300+ products into one system and cut about 20 hours of manual work a week. That's the work I love: learning how a business runs, then building what it needs to run better.
+**I find what slows a business down, then build what fixes it.** I turn scattered data and manual work into systems people rely on. One of them saved a team about 20 hours every week.
 
 Based in Manila. Information Systems at the University of Santo Tomas, class of 2028, consistent Dean's Lister with magna cum laude standing.
 
