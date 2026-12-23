@@ -30,3 +30,7 @@
 ### Tools
 
 Python, SQL, PySpark, Databricks, Snowflake, dbt, Airflow, Kafka, AWS, Docker, Power BI
+
+### Outside of data
+
+Lately I've been exploring software development, cloud, AI and how startups get built. In my free time I play basketball, work out, and read up on fintech, crypto and business.
