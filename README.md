@@ -46,15 +46,15 @@ I'm one of the 38. Databricks chose me for its first Student Fellows Program, an
   <img src="assets/map-light.svg" width="100%" alt="Transit-style map of five data pipelines. Three of them run through Databricks, two through AWS S3 and two through dbt. Each project is described below.">
 </picture>
 
-**[Crypto pipeline](https://github.com/jatjatlopez/lopez-crypto-pipeline)** collects prices, market sentiment and news, then models them in Databricks and dbt for a Streamlit dashboard. GitHub Actions has run its ingestion more than 900 times.
+**[Crypto pipeline](https://github.com/johnbblopez/lopez-crypto-pipeline)** collects prices, market sentiment and news, then models them in Databricks and dbt for a Streamlit dashboard. GitHub Actions has run its ingestion more than 900 times.
 
-**[Banking data stack](https://github.com/jatjatlopez/lopez-banking-modern-datastack)** streams every change in a simulated bank's PostgreSQL database through Debezium and Kafka into Snowflake. dbt keeps the full history of each customer and account.
+**[Banking data stack](https://github.com/johnbblopez/lopez-banking-modern-datastack)** streams every change in a simulated bank's PostgreSQL database through Debezium and Kafka into Snowflake. dbt keeps the full history of each customer and account.
 
-**[Sportsbar ETL](https://github.com/jatjatlopez/sportsbar-etl-proj)** processes a year of sales for a simulated sports nutrition distributor: 133 products, 53 customers and more than 40 million units. Loads are incremental and safe to re-run: a repeated job updates existing rows instead of duplicating them.
+**[Sportsbar ETL](https://github.com/johnbblopez/sportsbar-etl-proj)** processes a year of sales for a simulated sports nutrition distributor: 133 products, 53 customers and more than 40 million units. Loads are incremental and safe to re-run: a repeated job updates existing rows instead of duplicating them.
 
-**[Sales lakehouse](https://github.com/jatjatlopez/databricks_DE_proj)** combines CRM and ERP files into one star schema on Databricks, using PySpark and Delta Lake.
+**[Sales lakehouse](https://github.com/johnbblopez/databricks_DE_proj)** combines CRM and ERP files into one star schema on Databricks, using PySpark and Delta Lake.
 
-**[MaxiPay PH](https://github.com/jatjatlopez/dep-data-engineering-lopez)** asks whether tech salaries in the Philippines are keeping up with inflation. I'm building it in the Data Engineering Pilipinas cohort, as one of 50 builders picked from more than 850 applicants.
+**[MaxiPay PH](https://github.com/johnbblopez/dep-data-engineering-lopez)** asks whether tech salaries in the Philippines are keeping up with inflation. I'm building it in the Data Engineering Pilipinas cohort, as one of 50 builders picked from more than 850 applicants.
 
 ### What I work with
 
