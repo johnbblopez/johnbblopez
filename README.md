@@ -21,10 +21,10 @@
 Select any certificate to verify it.
 
 <a href="https://www.datacamp.com/certificate/DE0015422749229"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-de-pro-dark.svg"><img src="assets/cert-de-pro-light.svg" width="220" alt="Data Engineer Professional, DataCamp"></picture></a>
-<a href="https://www.datacamp.com/certificate/DEA0017342919109"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-de-assoc-dark.svg"><img src="assets/cert-de-assoc-light.svg" width="220" alt="Data Engineer Associate, DataCamp"></picture></a>
-<a href="https://www.datacamp.com/skill-verification/DL0036280132534"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-literacy-dark.svg"><img src="assets/cert-literacy-light.svg" width="220" alt="Data Literacy, DataCamp"></picture></a><br>
 <a href="https://www.datacamp.com/certificate/DA0026219043945"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-da-pro-dark.svg"><img src="assets/cert-da-pro-light.svg" width="220" alt="Data Analyst Professional, DataCamp"></picture></a>
+<a href="https://www.datacamp.com/certificate/DEA0017342919109"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-de-assoc-dark.svg"><img src="assets/cert-de-assoc-light.svg" width="220" alt="Data Engineer Associate, DataCamp"></picture></a>
 <a href="https://www.datacamp.com/certificate/DAA0010263659768"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-da-assoc-dark.svg"><img src="assets/cert-da-assoc-light.svg" width="220" alt="Data Analyst Associate, DataCamp"></picture></a>
+<a href="https://www.datacamp.com/skill-verification/DL0036280132534"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-literacy-dark.svg"><img src="assets/cert-literacy-light.svg" width="220" alt="Data Literacy, DataCamp"></picture></a>
 <a href="https://c46e136a583f7e334124-ac22991740ab4ff17e21daf2ed577041.ssl.cf1.rackcdn.com/Certificate/ScrumFundamentalsCertified-JohnLopez-1205259-20261104.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cert-scrum-dark.svg"><img src="assets/cert-scrum-light.svg" width="220" alt="Scrum Fundamentals Certified, ScrumStudy"></picture></a>
 
 - **Magna cum laude standing** and consistent Dean's Lister at the University of Santo Tomas
