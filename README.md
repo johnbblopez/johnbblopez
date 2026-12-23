@@ -5,10 +5,10 @@ Based in Manila, studying Information Systems at the University of Santo Tomas, 
 <a href="https://www.linkedin.com/in/jatjatlopez/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="36" align="center" alt="Connect on LinkedIn"></picture></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/map-dark-small.svg">
-  <source media="(max-width: 600px)" srcset="assets/map-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.svg">
-  <img src="assets/map-light.svg" width="100%" alt="7,171 people applied and 38 were chosen for the first Databricks Student Fellows program. A map of the Asia-Pacific region is drawn with one dot per applicant. The chosen 38 are gold, and one is marked: Me, in Manila. Dot locations are illustrative.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/apj-dark-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/apj-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/apj-dark.svg">
+  <img src="assets/apj-light.svg" width="100%" alt="7,171 people applied and 38 were chosen for the first Databricks Student Fellows program. A map of the Asia-Pacific region is drawn with one dot per applicant. The chosen 38 are gold, and one is marked: Me, in Manila. Dot locations are illustrative.">
 </picture>
 
 ### Experience
