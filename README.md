@@ -19,11 +19,11 @@
 
 ### Selected projects
 
-<a href="https://github.com/johnbblopez/lopez-banking-modern-datastack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-banking-dark.svg"><img src="assets/btn-banking-light.svg" height="36" align="center" alt="Banking data stack"></picture></a>&nbsp; Database changes streamed through Kafka into Snowflake, modeled with dbt
+<a href="https://github.com/johnbblopez/lopez-banking-modern-datastack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-banking-dark.svg"><img src="assets/btn-banking-light.svg" height="36" align="center" alt="Banking data stack"></picture></a>&nbsp; PostgreSQL to Snowflake through Kafka and dbt
 
-<a href="https://github.com/johnbblopez/sportsbar-etl-proj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-sportsbar-dark.svg"><img src="assets/btn-sportsbar-light.svg" height="36" align="center" alt="Sportsbar ETL"></picture></a>&nbsp; A year of sales loaded into Databricks, incremental and safe to re-run
+<a href="https://github.com/johnbblopez/sportsbar-etl-proj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-sportsbar-dark.svg"><img src="assets/btn-sportsbar-light.svg" height="36" align="center" alt="Sportsbar ETL"></picture></a>&nbsp; A year of sales in a Databricks lakehouse
 
-<a href="https://github.com/johnbblopez/lopez-crypto-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-crypto-dark.svg"><img src="assets/btn-crypto-light.svg" height="36" align="center" alt="Crypto pipeline"></picture></a>&nbsp; Prices, sentiment and news from three APIs, using S3, Databricks and dbt
+<a href="https://github.com/johnbblopez/lopez-crypto-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-crypto-dark.svg"><img src="assets/btn-crypto-light.svg" height="36" align="center" alt="Crypto pipeline"></picture></a>&nbsp; Three APIs into S3, Databricks and dbt
 
 ### DataCamp certifications
 
