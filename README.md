@@ -1,11 +1,11 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/query-dark-small.svg">
-  <source media="(max-width: 600px)" srcset="assets/query-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/query-dark.svg">
-  <img src="assets/query-light.svg" width="100%" alt="select * from builders where obsession &gt; talent. One row returned: John Lopez, data, cloud and AI.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="select * from builders where obsession &gt; talent. One row returned: John Lopez. Data, Cloud &amp; AI.">
 </picture>
 
-**Entrepreneur at heart, data engineer by craft.** I care about how businesses work and what makes them grow. Technology is how I help: I turn messy data into systems people can run a business on.
+**Entrepreneur at heart, technologist by craft.** I care about how businesses work and what makes them grow. I use technology to build the systems that help them run better and scale.
 
 Based in Manila, studying Information Systems at the University of Santo Tomas, class of 2028.
 
