@@ -10,10 +10,10 @@
 <a href="https://www.linkedin.com/in/jatjatlopez/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" alt="Connect on LinkedIn" height="38"></picture></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/fellows-dark-small.svg">
-  <source media="(max-width: 600px)" srcset="assets/fellows-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/fellows-dark.svg">
-  <img src="assets/fellows-light.svg" width="100%" alt="7,171 people applied and 38 were chosen for the first Databricks Student Fellows program. A map of the Asia-Pacific region is drawn with one dot per applicant. The chosen 38 are gold, and one is marked: Me, in Manila. Dot locations are illustrative.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/apj-map-dark-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/apj-map-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/apj-map-dark.svg">
+  <img src="assets/apj-map-light.svg" width="100%" alt="7,171 people applied and 38 were chosen for the first Databricks Student Fellows program. A map of the Asia-Pacific region is drawn with one dot per applicant. The chosen 38 are gold, and one is marked: Me, in Manila. Dot locations are illustrative.">
 </picture>
 
 ### Projects
@@ -34,10 +34,10 @@
 ### Experience
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/roles-dark-small.svg">
-  <source media="(max-width: 600px)" srcset="assets/roles-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/roles-dark.svg">
-  <img src="assets/roles-light.svg" width="100%" alt="Databricks, Student Fellow, Aug 2026 to now: leading workshops and datathons for 100+ students. AWS Builders UST, Data Engineering Lead, Nov 2026 to now: teaching 20+ members and mentoring 10+ data engineers. KPMG Philippines, Technology Consultant Intern, Sep to Nov 2026: wrote 20+ user stories. Eskwelabs, Data Modeler Intern, May to Aug 2026: modeled loan risk on 7,700+ records. Juana Maria Delicacies, Operations and Systems Analyst, May 2025 to May 2026: automated about 20 hours of work a week.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/experience-dark-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/experience-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/experience-dark.svg">
+  <img src="assets/experience-light.svg" width="100%" alt="Databricks, Student Fellow, Aug 2026 to now: leading workshops and datathons for 100+ students. AWS Builders UST, Data Engineering Lead, Nov 2026 to now: teaching 20+ members and mentoring 10+ data engineers. KPMG Philippines, Technology Consultant Intern, Sep to Nov 2026: wrote 20+ user stories. Eskwelabs, Data Modeler Intern, May to Aug 2026: modeled loan risk on 7,700+ records. Juana Maria Delicacies, Operations and Systems Analyst, May 2025 to May 2026: automated about 20 hours of work a week.">
 </picture>
 
 ### Skills
