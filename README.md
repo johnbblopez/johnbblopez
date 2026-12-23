@@ -1,8 +1,8 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-dark-small.svg">
-  <source media="(max-width: 600px)" srcset="assets/banner-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" width="100%" alt="select * from builders where obsession &gt; talent. One row returned: John Lopez. Data, Cloud &amp; AI.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/header-dark-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/header-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="select * from builders where obsession &gt; talent. One row returned: John Lopez. Data, Cloud &amp; AI.">
 </picture>
 
 **Entrepreneur at heart, technologist by craft.** I care about how businesses work and what makes them grow. I use technology to build the systems that help them run better and scale.
