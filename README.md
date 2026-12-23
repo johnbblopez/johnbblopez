@@ -1,12 +1,12 @@
 **Data engineer in Manila.** I build pipelines that turn messy source files into tables people can trust. Studying Information Systems at the University of Santo Tomas, class of 2028.
 
-[LinkedIn](https://www.linkedin.com/in/jatjatlopez/)
+<a href="https://www.linkedin.com/in/jatjatlopez/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="36" align="center" alt="Connect on LinkedIn"></picture></a>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/apj-fellows-dark-small.svg">
-  <source media="(max-width: 600px)" srcset="assets/apj-fellows-light-small.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/apj-fellows-dark.svg">
-  <img src="assets/apj-fellows-light.svg" width="100%" alt="7,171 people applied and 38 were chosen for the first Databricks Student Fellows program. A map of the Asia-Pacific region is drawn with one dot per applicant. The chosen 38 are gold, and one is marked: Me, in Manila. Dot locations are illustrative.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/fellows-map-dark-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/fellows-map-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/fellows-map-dark.svg">
+  <img src="assets/fellows-map-light.svg" width="100%" alt="7,171 people applied and 38 were chosen for the first Databricks Student Fellows program. A map of the Asia-Pacific region is drawn with one dot per applicant. The chosen 38 are gold, and one is marked: Me, in Manila. Dot locations are illustrative.">
 </picture>
 
 ### Experience
@@ -19,13 +19,15 @@
 
 ### Selected projects
 
-- **[Banking data stack](https://github.com/johnbblopez/lopez-banking-modern-datastack)** streams database changes through Kafka into Snowflake, modeled with dbt
-- **[Sportsbar ETL](https://github.com/johnbblopez/sportsbar-etl-proj)** loads a year of sales into a Databricks lakehouse, incrementally and safe to re-run
-- **[Crypto pipeline](https://github.com/johnbblopez/lopez-crypto-pipeline)** combines prices, sentiment and news from three APIs using S3, Databricks and dbt
+<a href="https://github.com/johnbblopez/lopez-banking-modern-datastack"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-banking-dark.svg"><img src="assets/btn-banking-light.svg" height="36" align="center" alt="Banking data stack"></picture></a>&nbsp; Database changes streamed through Kafka into Snowflake, modeled with dbt
 
-### Certifications
+<a href="https://github.com/johnbblopez/sportsbar-etl-proj"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-sportsbar-dark.svg"><img src="assets/btn-sportsbar-light.svg" height="36" align="center" alt="Sportsbar ETL"></picture></a>&nbsp; A year of sales loaded into Databricks, incremental and safe to re-run
 
-[Data Engineer Professional](https://www.datacamp.com/certificate/DE0015422749229) and [Data Analyst Professional](https://www.datacamp.com/certificate/DA0026219043945), DataCamp
+<a href="https://github.com/johnbblopez/lopez-crypto-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-crypto-dark.svg"><img src="assets/btn-crypto-light.svg" height="36" align="center" alt="Crypto pipeline"></picture></a>&nbsp; Prices, sentiment and news from three APIs, using S3, Databricks and dbt
+
+### DataCamp certifications
+
+<a href="https://www.datacamp.com/certificate/DE0015422749229"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cert-engineer-dark.svg"><img src="assets/btn-cert-engineer-light.svg" height="36" align="center" alt="Data Engineer Professional"></picture></a> <a href="https://www.datacamp.com/certificate/DA0026219043945"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cert-analyst-dark.svg"><img src="assets/btn-cert-analyst-light.svg" height="36" align="center" alt="Data Analyst Professional"></picture></a>
 
 ### Tools
 
