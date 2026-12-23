@@ -5,7 +5,9 @@
   <img src="assets/header-light.svg" width="100%" alt="select * from builders where obsession &gt; talent. One row returned: John Lopez. Data, Cloud &amp; AI.">
 </picture>
 
-**Entrepreneur at heart. I leverage technology to scale businesses.** I find what slows a company down, then build the systems that let it grow. One of them saved a team about 20 hours every week.
+**Business-minded. Technology-driven. Entrepreneur at heart.**
+
+I leverage data, software, and cloud technologies to solve business problems, build better systems, and scale operations. I believe great technology isn't just about what you build, but the problems it solves and the businesses it enables.
 
 Based in Manila. Information Systems at the University of Santo Tomas, class of 2028, consistent Dean's Lister with magna cum laude standing.
 
