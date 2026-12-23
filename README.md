@@ -13,7 +13,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/fellows-dark-small.svg">
   <source media="(max-width: 600px)" srcset="assets/fellows-light-small.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/fellows-dark.svg">
-  <img src="assets/fellows-light.svg" width="100%" alt="7,171 applied and 38 were chosen for the first Databricks Student Fellows program. Each dot is one applicant. The chosen 38 are gold, and one is marked me.">
+  <img src="assets/fellows-light.svg" width="100%" alt="7,171 people applied and 38 were chosen for the first Databricks Student Fellows program. A map of the Asia-Pacific region is drawn with one dot per applicant. The chosen 38 are gold, and one is marked: Me, in Manila. Dot locations are illustrative.">
 </picture>
 
 ### Projects
