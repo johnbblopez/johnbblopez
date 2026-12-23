@@ -1,3 +1,10 @@
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/query-dark-small.svg">
+  <source media="(max-width: 600px)" srcset="assets/query-light-small.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/query-dark.svg">
+  <img src="assets/query-light.svg" width="100%" alt="select * from builders where obsession &gt; talent. One row returned: John Lopez, data, cloud and AI.">
+</picture>
+
 **Entrepreneur at heart, data engineer by craft.** I care about how businesses work and what makes them grow. Technology is how I help: I turn messy data into systems people can run a business on.
 
 Based in Manila, studying Information Systems at the University of Santo Tomas, class of 2028.
@@ -27,9 +34,9 @@ Based in Manila, studying Information Systems at the University of Santo Tomas, 
 
 <a href="https://github.com/johnbblopez/lopez-crypto-pipeline"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-crypto-dark.svg"><img src="assets/btn-crypto-light.svg" height="36" align="center" alt="Crypto pipeline"></picture></a>&nbsp; Three APIs into S3, Databricks and dbt
 
-### DataCamp certifications
+### Certifications
 
-<a href="https://www.datacamp.com/certificate/DE0015422749229"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cert-engineer-dark.svg"><img src="assets/btn-cert-engineer-light.svg" height="36" align="center" alt="Data Engineer Professional"></picture></a> <a href="https://www.datacamp.com/certificate/DA0026219043945"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cert-analyst-dark.svg"><img src="assets/btn-cert-analyst-light.svg" height="36" align="center" alt="Data Analyst Professional"></picture></a>
+<a href="https://www.datacamp.com/certificate/DE0015422749229"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cert-engineer-dark.svg"><img src="assets/btn-cert-engineer-light.svg" height="36" align="center" alt="Data Engineer Professional"></picture></a> <a href="https://www.datacamp.com/certificate/DA0026219043945"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cert-analyst-dark.svg"><img src="assets/btn-cert-analyst-light.svg" height="36" align="center" alt="Data Analyst Professional"></picture></a> <a href="https://c46e136a583f7e334124-ac22991740ab4ff17e21daf2ed577041.ssl.cf1.rackcdn.com/Certificate/ScrumFundamentalsCertified-JohnLopez-1205259-20261104.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-cert-scrum-dark.svg"><img src="assets/btn-cert-scrum-light.svg" height="36" align="center" alt="Scrum Fundamentals Certified, ScrumStudy"></picture></a>
 
 ### Tools
 
