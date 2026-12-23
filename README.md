@@ -1,4 +1,6 @@
-**Data engineer in Manila.** I build pipelines that turn messy source files into tables people can trust. Studying Information Systems at the University of Santo Tomas, class of 2028.
+**Entrepreneur at heart, data engineer by craft.** I care about how businesses work and what makes them grow. Technology is how I help: I turn messy data into systems people can run a business on.
+
+Based in Manila, studying Information Systems at the University of Santo Tomas, class of 2028.
 
 <a href="https://www.linkedin.com/in/jatjatlopez/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="36" align="center" alt="Connect on LinkedIn"></picture></a>
 
