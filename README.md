@@ -7,7 +7,7 @@
 
 **Entrepreneur at heart, technologist by craft.** I care about how businesses work and what makes them grow. I use technology to build the systems that help them run better and scale.
 
-Based in Manila, studying Information Systems at the University of Santo Tomas, class of 2028.
+Based in Manila. Information Systems at the University of Santo Tomas, class of 2028, consistent Dean's Lister with magna cum laude standing.
 
 <a href="https://www.linkedin.com/in/jatjatlopez/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg"><img src="assets/btn-linkedin-light.svg" height="36" align="center" alt="Connect on LinkedIn"></picture></a>
 
@@ -25,6 +25,12 @@ Based in Manila, studying Information Systems at the University of Santo Tomas, 
 - **KPMG Philippines**, Technology Consultant Intern, Sep to Nov 2026
 - **Eskwelabs**, Data Modeler Intern, May to Aug 2026
 - **Juana Maria Delicacies**, Operations and Systems Analyst, May 2025 to May 2026
+
+### Leadership
+
+- **[Data Engineering Pilipinas](https://dataengineering.ph/leaders.html)**, Community Leader and Moderator, Feb 2026 to present
+- **AWS Learning Club UST**, Director, Marketing Committee, Jun 2026 to present
+- **UST ICS Student Council**, Director, Audit and Logistics, Sep 2025 to May 2026
 
 ### Selected projects
 
