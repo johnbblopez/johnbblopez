@@ -58,11 +58,11 @@ I'm one of the 38. Databricks chose me for its first Student Fellows Program, an
 
 ### What I work with
 
-| | |
-|:--|:--|
-| **Pipelines** | PySpark, dbt, Airflow, Kafka, Docker, CI/CD, Git |
-| **Platforms** | Databricks, Snowflake, AWS, Azure |
-| **Analysis** | SQL, Python, Power BI, Looker Studio, Streamlit, Excel |
-| **Certifications** | DataCamp Data Engineer Professional, DataCamp Data Analyst Professional, Scrum Fundamentals Certified |
+<table>
+  <tr><td><b>Pipelines</b></td><td>PySpark, dbt, Airflow, Kafka, Docker, CI/CD, Git</td></tr>
+  <tr><td><b>Platforms</b></td><td>Databricks, Snowflake, AWS, Azure</td></tr>
+  <tr><td><b>Analysis</b></td><td>SQL, Python, Power BI, Looker Studio, Streamlit, Excel</td></tr>
+  <tr><td><b>Certifications</b></td><td>DataCamp Data Engineer Professional, DataCamp Data Analyst Professional, Scrum Fundamentals Certified</td></tr>
+</table>
 
 Outside of work I help run [Data Engineering Pilipinas](https://github.com/dataengineeringpilipinas) as a moderator and community leader, and play basketball.
